@@ -1,0 +1,27 @@
+{
+  "_comment": "Reviewed chunking decisions (s7.4). Signed by the manifest. Markers must match exactly once in the doc, else the build stops.",
+  "section_slugs": {
+    "POL-PRD-010": {"Classic Card": "classic", "Signature Card": "signature", "Personal Loan": "personal_loan"}
+  },
+  "explicit_chunks": {
+    "POL-FEE-007": [
+      {"slug": "waiver_classic", "title": "Annual card fee, Classic", "start": "| Annual card fee, Classic", "end": "| Annual card fee, Classic"},
+      {"slug": "waiver_signature", "title": "Annual card fee, Signature", "start": "| Annual card fee, Signature", "end": "| Annual card fee, Signature"},
+      {"slug": "charges", "title": "Charges", "start": "| Late payment, balance up to", "end": "| Duplicate statement"},
+      {"slug": "goodwill", "title": "Goodwill reversals", "start": "Fees reversed as a goodwill", "end": "two reversals per customer per financial year."}
+    ]
+  },
+  "chunk_products": {
+    "POL-PRD-010#classic": ["Classic"],
+    "POL-PRD-010#signature": ["Signature"],
+    "POL-PRD-010#personal_loan": ["Personal Loan"],
+    "POL-FEE-007#waiver_classic": ["Classic"],
+    "POL-FEE-007#waiver_signature": ["Signature"],
+    "POL-FEE-007#charges": ["Classic", "Signature"],
+    "POL-FEE-007#goodwill": ["Classic", "Signature"]
+  },
+  "decision_only_chunks": ["POL-CRD-001#s1"],
+  "expected_uncovered": {
+    "POL-FEE-007": ["| Charge | Amount |", "| --- | --- |"]
+  }
+}

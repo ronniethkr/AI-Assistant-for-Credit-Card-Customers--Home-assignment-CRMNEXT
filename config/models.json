@@ -1,0 +1,17 @@
+{
+  "primary": {
+    "name": "llama3.2:latest",
+    "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72"
+  },
+  "fallback": {
+    "name": "ALIENTELLIGENCE/neuralnetworkengineer:latest",
+    "digest": "dbfa2bb58f39536642fad224f5d948fa77016e4f193e7a478f0f948d962d4e84"
+  },
+  "embed": {
+    "name": "nomic-embed-text:latest",
+    "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+    "dim": 768,
+    "document_prefix": "search_document: ",
+    "query_prefix": "search_query: "
+  }
+}

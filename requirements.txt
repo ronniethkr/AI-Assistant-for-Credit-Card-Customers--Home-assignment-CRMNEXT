@@ -1,0 +1,28 @@
+# Exact pins, verified installing on Python 3.14.4 / Windows 11 (Phase 0, 2026-12-03).
+# Direct dependencies (each justified). No LangChain/LlamaIndex/vector DB by design.
+pydantic==2.14.4        # schemas: strict, frozen models for Draft/Decision/AgentResponse
+fastapi==0.165.1        # POST /ask endpoint (sync def), kept alongside the CLI
+uvicorn==0.55.0         # ASGI server to run the FastAPI app locally
+httpx==0.29.0           # Ollama HTTP client (chat/embed/tags) + FastAPI TestClient
+numpy==2.5.5            # cosine similarity over 768-dim nomic embeddings
+pytest==9.2.0           # test runner (markers: llm)
+
+# Transitive dependencies, pinned so CI installs exactly what was verified locally.
+annotated-doc==0.0.7    # transitive: fastapi
+annotated-types==0.8.0  # transitive: pydantic
+anyio==4.16.0           # transitive: httpx, starlette
+certifi==2026.11.20     # transitive: httpx
+click==8.5.1            # transitive: uvicorn
+colorama==0.4.6         # transitive: click, pytest (Windows console colours)
+h11==0.16.0             # transitive: httpcore, uvicorn
+httpcore==1.0.9         # transitive: httpx
+idna==3.20              # transitive: httpx, anyio
+iniconfig==2.3.1        # transitive: pytest
+opentelemetry-api==1.45.3  # transitive: fastapi 0.165.1 declares it (checked with pip show)
+packaging==26.4         # transitive: pytest
+pluggy==1.7.0           # transitive: pytest
+pydantic_core==2.50.5   # transitive: pydantic
+Pygments==2.21.0        # transitive: pytest
+starlette==1.10.0       # transitive: fastapi
+typing-inspection==0.4.5   # transitive: pydantic, fastapi
+typing_extensions==4.16.0  # transitive: pydantic, fastapi

@@ -1,0 +1,31 @@
+{
+  "_comment": "Curated categories and search aliases (s7.5). Signed by the manifest. Aliases are SEARCH AIDS ONLY: never citable, never shown to the LLM or the customer.",
+  "header_template_version": "h1",
+  "categories": {
+    "POL-CRD-001": "Credit Limit",
+    "POL-CRD-002": "Credit Limit",
+    "POL-CRD-003": "Credit Limit",
+    "POL-CRD-011": "Credit Limit",
+    "POL-CON-004": "Customer Vulnerability",
+    "POL-KYC-008": "KYC",
+    "POL-FEE-007": "Fees and Charges",
+    "POL-PRD-010": "Product Terms",
+    "POL-SVC-005": "Disputes",
+    "POL-SVC-006": "Escalation and Routing",
+    "POL-GOV-009": "Decline Reasons",
+    "POL-OPS-012": "Operational Notes (NOT INDEXED)"
+  },
+  "aliases": {
+    "POL-FEE-007#charges": ["international", "abroad", "overseas", "forex", "foreign transaction", "currency conversion", "ATM withdrawal"],
+    "POL-FEE-007#waiver_classic": ["annual fee waiver", "yearly fee"],
+    "POL-FEE-007#waiver_signature": ["annual fee waiver", "yearly fee"],
+    "POL-FEE-007#goodwill": ["fee reversal", "refund a charge", "waive a fee"],
+    "POL-PRD-010#classic": ["interest rate", "APR", "grace period"],
+    "POL-PRD-010#signature": ["interest rate", "APR", "grace period", "airport lounge"],
+    "POL-PRD-010#personal_loan": ["EMI", "prepayment", "loan closure"],
+    "POL-SVC-005#body": ["fraud", "unauthorised transaction", "chargeback", "card misuse"],
+    "POL-CRD-001#s3": ["higher limit", "limit enhancement"],
+    "POL-CRD-003#s5": ["small increase", "new customer"],
+    "POL-KYC-008#body": ["know your customer", "documents update"]
+  }
+}

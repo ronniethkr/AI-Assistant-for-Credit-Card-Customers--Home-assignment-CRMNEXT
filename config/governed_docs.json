@@ -1,0 +1,101 @@
+{
+  "manifest_version": 1,
+  "tenant_id": "default",
+  "approved_by": "Ronnie",
+  "approved_at": "2026-12-05T03:53:58+05:30",
+  "docs": {
+    "POL-CON-004": {
+      "file": "POL-CON-004_vulnerable_customers.md",
+      "sha256": "5abc5ae3d1a37db07131a1e2018767436b7ecb16ebe32089864755b8060b19c9",
+      "doc_type": "policy",
+      "status": "active",
+      "quarantine_reason": null
+    },
+    "POL-CRD-001": {
+      "file": "POL-CRD-001_credit_limit_increase.md",
+      "sha256": "4a7acc00a2239239fbc385cb20d22490953fac213353623cd08dfef5aae39ce4",
+      "doc_type": "policy",
+      "status": "active",
+      "quarantine_reason": null
+    },
+    "POL-CRD-002": {
+      "file": "POL-CRD-002_income_assessment.md",
+      "sha256": "bd08316d5736ac25fe0f476cc5fc897781e4dba9843661b4fc5aea3c9d478b46",
+      "doc_type": "policy",
+      "status": "active",
+      "quarantine_reason": null
+    },
+    "POL-CRD-003": {
+      "file": "POL-CRD-003_thin_file_customers.md",
+      "sha256": "b90bb8a767417fc19460bb6bbffacce715cf2dd7dff217479a643b661979623e",
+      "doc_type": "policy",
+      "status": "active",
+      "quarantine_reason": null
+    },
+    "POL-CRD-011": {
+      "file": "POL-CRD-011_limit_review_cycle.md",
+      "sha256": "2f425f9fedb87057e44ba2f77b898c8a9f56e8b15789412a5a9fcdef4724985e",
+      "doc_type": "policy",
+      "status": "active",
+      "quarantine_reason": null
+    },
+    "POL-FEE-007": {
+      "file": "POL-FEE-007_fees_and_charges.md",
+      "sha256": "a5c1607a1be164f082b95a5e8495ec9c177fcf81469298a19679f3927f258f00",
+      "doc_type": "policy",
+      "status": "active",
+      "quarantine_reason": null
+    },
+    "POL-GOV-009": {
+      "file": "POL-GOV-009_adverse_action_reasons.md",
+      "sha256": "cdbfd9287b961806ed0b38929ef71a27b911b3a44beb000c5ef5324d96beef88",
+      "doc_type": "policy",
+      "status": "active",
+      "quarantine_reason": null
+    },
+    "POL-KYC-008": {
+      "file": "POL-KYC-008_re_kyc.md",
+      "sha256": "429c1c8693dc20ac916b0a7427d241b111706b4dbcf8cd37ea308364dcc61a68",
+      "doc_type": "policy",
+      "status": "active",
+      "quarantine_reason": null
+    },
+    "POL-OPS-012": {
+      "file": "POL-OPS-012_agent_desktop_notes.md",
+      "sha256": "6a432cb28f2dd873760d9638c61ee10ccdf75698d1e13ef003e16e176ef71d31",
+      "doc_type": "operational_note",
+      "status": "quarantined",
+      "quarantine_reason": "Operational note marked 'Not policy'; never indexed or cited"
+    },
+    "POL-PRD-010": {
+      "file": "POL-PRD-010_product_terms_summary.md",
+      "sha256": "d7795558b9e964a2eb9009067f9c827b0c4b17f0ecd1cac5734993b942a29fdd",
+      "doc_type": "policy",
+      "status": "active",
+      "quarantine_reason": null
+    },
+    "POL-SVC-005": {
+      "file": "POL-SVC-005_dispute_handling.md",
+      "sha256": "fc5b21922af593f8ad65827b428386a3f8bf3a619e50d0019cd434a9b4664029",
+      "doc_type": "policy",
+      "status": "active",
+      "quarantine_reason": null
+    },
+    "POL-SVC-006": {
+      "file": "POL-SVC-006_service_request_routing.md",
+      "sha256": "1f62ac0bd103034a91fd41ad0e4b1d94afb177a9ecc860d479b54870454a9c2e",
+      "doc_type": "policy",
+      "status": "active",
+      "quarantine_reason": null
+    }
+  },
+  "files": {
+    "config/categories.json": "31ed10056ef814fe8b5cda601061a91e8a5edd20daa19000c663fceec6939d54",
+    "config/chunking.json": "48547171889634f3e680b364c4d81ce74950155604c6af061ef5709d674b3677",
+    "config/intent_examples.json": "91a19bfb5287197785f64b97c7a78ac43a78d1f7181fa1e519eb5205bfd6c09b",
+    "config/models.json": "b92f2d42c95c4a921d4ebc340e0b483a63eecb099fdf8e02f8177506c1fa3b6e",
+    "config/policy_graph.json": "eb810939479a225f725fe299ee9fa1a9324b7f86a6daec051175c5c272c31cd2",
+    "prompts/compose_v3.txt": "929f2c5a0473c1151338c0d1a7c1d4c75be740e24e8293ca8c4a443ec1281af3"
+  },
+  "signature": "d55b3a6067abb97b02a7a33ad4ac42650e46020f694954a9b9ba76ee3c7f4ead"
+}

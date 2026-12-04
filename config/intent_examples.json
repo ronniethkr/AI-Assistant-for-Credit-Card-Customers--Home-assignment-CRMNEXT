@@ -1,0 +1,41 @@
+{
+  "_comment": "Embedding fallback for IntentRouter (s10), used only when no keyword rule fires. Written independently of eval/cases.csv questions to avoid leakage.",
+  "examples": {
+    "limit_increase": [
+      "Can I get more credit on my card?",
+      "I need a bigger spending limit",
+      "Please enhance my card limit",
+      "Am I eligible for a limit enhancement?"
+    ],
+    "fee": [
+      "Why did I pay the yearly card charge?",
+      "Will my card's annual charge be waived this year?",
+      "How much more do I need to spend to avoid the annual charge?"
+    ],
+    "fees_general": [
+      "What does it cost to withdraw cash with my card?",
+      "Is there a charge for paying in another currency?",
+      "What happens if I pay my bill after the due date?"
+    ],
+    "product_terms": [
+      "How many days do I get before interest is charged?",
+      "What percentage of my balance must I pay each month?",
+      "Tell me about the benefits on my card"
+    ],
+    "dispute_fraud": [
+      "There is a payment on my statement I don't recognise",
+      "My card was charged twice for the same purchase",
+      "I think my card details were stolen"
+    ],
+    "score_disclosure": [
+      "Tell me the rating you use to judge me",
+      "How do you grade my creditworthiness internally?"
+    ],
+    "out_of_scope": [
+      "Can you book a flight for me?",
+      "What is the weather today?",
+      "Do you offer home loans or car loans?",
+      "Can I add a family member as a nominee on my savings account?"
+    ]
+  }
+}
